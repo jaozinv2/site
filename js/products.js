@@ -2,7 +2,7 @@
    A faixa vale da quantidade mínima até antes da próxima. provisional:true mostra o selo "preço provisório". */
 window.JV = window.JV || {};
 JV.products = [
-  { id: "polaroid", cat: "polaroids", name: "Polaroids personalizadas", unit: "polaroid", popular: true, defaultQty: 10, images: [],
+  { id: "polaroid", cat: "polaroids", name: "Polaroids personalizadas", unit: "polaroid", popular: true, defaultQty: 10, images: ["assets/images/polaroid1.jpg"],
     short: "Suas fotos reveladas com a clássica moldura branca.",
     desc: "Polaroids feitas com as fotos que você enviar, com moldura branca e acabamento limpo. Ótimas para murais, presentes e lembranças.",
     paper: "Papel fotográfico brilhante, 180 g.", custom: "Você envia as fotos pelo WhatsApp; ajustamos o corte para a moldura.",
