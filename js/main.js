@@ -1,7 +1,7 @@
 /* INTERFACE — renderiza produtos, calculadoras, carrinho e modal. */
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const qtys = {}; let cat = "all", term = "", openId = null;
-const qtyOf = id => qtys[id] || (qtys[id] = 10);
+const qtyOf = id => qtys[id] || (qtys[id] = JV.products.find(p => p.id === id).defaultQty || 1);
 
 // Ilustração do produto em SVG (variante v muda a cor)
 const art = (p, v = 0) => {
