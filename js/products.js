@@ -16,13 +16,13 @@ JV.products = [
     short: "Fotos impressas em papel fotográfico.",
     desc: "Impressão de fotos em papel fotográfico com cores vivas.",
     paper: "Papel fotográfico brilhante.", custom: "Informe o tamanho desejado ao combinar o pedido.",
-    tiers: [[1, 2.00]]
+    tiers: [[1, 2.00]] },
   { id: "colorida", cat: "impressoes", name: "Impressão colorida", unit: "página",
     short: "Documentos e trabalhos em cores.",
     desc: "Impressão colorida em folha A4 comum.", paper: "Papel sulfite A4 75 g.", custom: "Envie o arquivo em PDF.",
-   tiers: [[1, 1.00]]
+   tiers: [[1, 1.00]] },
   { id: "pb", cat: "impressoes", name: "Impressão preto e branco", unit: "página",
     short: "Textos e documentos em preto e branco.",
     desc: "Impressão preto e branco em folha A4 comum.", paper: "Papel sulfite A4 75 g.", custom: "Envie o arquivo em PDF.",
-    tiers: [[1, 0.50]]
+    tiers: [[1, 0.50]] },
 ];
