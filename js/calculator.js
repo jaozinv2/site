@@ -17,6 +17,6 @@ JV.calc = (p, qty) => {
     r.next = { min: n[0], unit: nu, missing: miss };
     r.msg = `Adicione mais ${miss} ${miss > 1 ? "unidades" : "unidade"} e pague ${JV.fmt(nu)} por cada ${p.unit}!`;
     if (nu * n[0] < r.total) r.msg += ` Levando ${n[0]}, você paga ${JV.fmt(nu * n[0])}: menos que agora.`;
-  } else r.msg = "Você já está na melhor faixa de preço!";
+    } else r.msg = p.tiers.length > 1 ? "Você já está na melhor faixa de preço!" : "";
   return r;
 };
