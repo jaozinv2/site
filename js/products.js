@@ -2,32 +2,27 @@
    A faixa vale da quantidade mínima até antes da próxima. provisional:true mostra o selo "preço provisório". */
 window.JV = window.JV || {};
 JV.products = [
-  { id: "polaroid", cat: "polaroids", name: "Polaroids personalizadas", unit: "polaroid", popular: true,
+  { id: "polaroid", cat: "polaroids", name: "Polaroids personalizadas", unit: "polaroid", popular: true, defaultQty: 10, images: [],
     short: "Suas fotos reveladas com a clássica moldura branca.",
     desc: "Polaroids feitas com as fotos que você enviar, com moldura branca e acabamento limpo. Ótimas para murais, presentes e lembranças.",
     paper: "Papel fotográfico brilhante, 180 g.", custom: "Você envia as fotos pelo WhatsApp; ajustamos o corte para a moldura.",
     tiers: [[1, 1.00], [6, 0.90], [16, 0.75], [31, 0.70], [51, 0.65], [101, 0.60]] },
-  { id: "photocard", cat: "photocards", name: "Photocards personalizados", unit: "photocard", popular: true, provisional: true,
+  { id: "photocard", cat: "photocards", name: "Photocards personalizados", unit: "photocard", popular: true, provisional: true, images: [],
     short: "Cartinhas de colecionador com a sua arte ou foto.",
     desc: "Photocards no tamanho tradicional, com cantos arredondados. Perfeitos para colecionar e trocar.",
     paper: "Papel fotográfico, acabamento a combinar.", custom: "Envie frente e verso (opcional).",
     tiers: [[1, 1.50], [6, 1.30], [21, 1.10], [51, 0.95]] },
-  { id: "photocard-pack", cat: "photocards", name: "Pacote com 10 photocards", unit: "pacote", provisional: true,
-    short: "Dez photocards por pacote.",
-    desc: "Pacote fechado com 10 photocards do mesmo tamanho. Quanto mais pacotes, menor o preço de cada um.",
-    paper: "Papel fotográfico.", custom: "Pode misturar artes diferentes no pacote.",
-    tiers: [[1, 12.00], [3, 11.00], [6, 10.00]] },
-  { id: "foto", cat: "impressoes", name: "Impressão fotográfica", unit: "foto", popular: true, provisional: true,
+  { id: "foto", cat: "impressoes", name: "Impressão fotográfica", unit: "foto", popular: true,
     short: "Fotos impressas em papel fotográfico.",
     desc: "Impressão de fotos em papel fotográfico com cores vivas.",
     paper: "Papel fotográfico brilhante.", custom: "Informe o tamanho desejado ao combinar o pedido.",
-    tiers: [[1, 1.50], [11, 1.30], [31, 1.10]] },
-  { id: "colorida", cat: "impressoes", name: "Impressão colorida", unit: "página", provisional: true,
+    tiers: [[1, 2.00]]
+  { id: "colorida", cat: "impressoes", name: "Impressão colorida", unit: "página",
     short: "Documentos e trabalhos em cores.",
     desc: "Impressão colorida em folha A4 comum.", paper: "Papel sulfite A4 75 g.", custom: "Envie o arquivo em PDF.",
-    tiers: [[1, 1.00], [21, 0.85], [51, 0.70]] },
-  { id: "pb", cat: "impressoes", name: "Impressão preto e branco", unit: "página", provisional: true,
+   tiers: [[1, 1.00]]
+  { id: "pb", cat: "impressoes", name: "Impressão preto e branco", unit: "página",
     short: "Textos e documentos em preto e branco.",
     desc: "Impressão preto e branco em folha A4 comum.", paper: "Papel sulfite A4 75 g.", custom: "Envie o arquivo em PDF.",
-    tiers: [[1, 0.50], [21, 0.40], [101, 0.30]] },
+    tiers: [[1, 0.50]]
 ];
