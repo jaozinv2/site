@@ -7,7 +7,7 @@ JV.products = [
     desc: "Polaroids feitas com as fotos que você enviar, com moldura branca e acabamento limpo. Ótimas para murais, presentes e lembranças.",
     paper: "Papel fotográfico brilhante, 180 g.", custom: "Você envia as fotos pelo WhatsApp; ajustamos o corte para a moldura.",
     tiers: [[1, 1.00], [6, 0.90], [16, 0.75], [31, 0.70], [51, 0.65], [101, 0.60]] },
-  { id: "photocard", cat: "photocards", name: "Photocards personalizados", unit: "photocard", popular: true, provisional: true, images: [],
+  { id: "photocard", cat: "photocards", name: "Photocards personalizados", unit: "photocard", popular: true, provisional: true, images: ["assets/images/photocard1.jpg"],
     short: "Cartinhas de colecionador com a sua arte ou foto.",
     desc: "Photocards no tamanho tradicional, com cantos arredondados. Perfeitos para colecionar e trocar.",
     paper: "Papel fotográfico, acabamento a combinar.", custom: "Envie frente e verso (opcional).",
