@@ -16,13 +16,6 @@ const art = (p, v = 0) => {
     : `<rect x="28" y="30" width="94" height="84" rx="3" fill="#fff" stroke="#1d2a6b" stroke-width="3"/><path d="M40 50h70M40 62h70M40 74h50M40 86h60" stroke="#1d2a6b" stroke-width="4"/>`;
   return `<svg viewBox="0 0 150 144" role="img" aria-label="${p.name}"><rect width="150" height="144" fill="${bg}"/>${body}</svg>`;
 };
-    if (p.images && p.images.length) return `<img class="pimg" src="${p.images[v % p.images.length]}" alt="${p.name}">`;
-  const bg = ["#c8f56a", "#ffd1e8", "#bfe3ff"][v % 3];
-  const body = p.cat === "polaroids" ? `<rect x="30" y="18" width="90" height="108" rx="3" fill="#fff" stroke="#1d2a6b" stroke-width="3"/><rect x="38" y="26" width="74" height="72" fill="#4aa3ee" stroke="#1d2a6b" stroke-width="2"/><circle cx="62" cy="50" r="8" fill="#fff"/><path d="M38 98l24-26 18 16 12-10 20 20z" fill="#5fb83a"/>`
-    : p.cat === "photocards" ? `<rect x="38" y="16" width="74" height="112" rx="10" fill="#fff" stroke="#1d2a6b" stroke-width="3"/><rect x="45" y="23" width="60" height="80" rx="6" fill="#ff5ea8"/><path d="M75 44l6 13 14 2-10 9 3 14-13-7-13 7 3-14-10-9 14-2z" fill="#fff"/>`
-    : `<rect x="28" y="30" width="94" height="84" rx="3" fill="#fff" stroke="#1d2a6b" stroke-width="3"/><path d="M40 50h70M40 62h70M40 74h50M40 86h60" stroke="#1d2a6b" stroke-width="4"/>`;
-  return `<svg viewBox="0 0 150 144" role="img" aria-label="${p.name}"><rect width="150" height="144" fill="${bg}"/>${body}</svg>`;
-};
 
 // Parte da calculadora que muda a cada digitação
 const outHTML = (p, full) => {
