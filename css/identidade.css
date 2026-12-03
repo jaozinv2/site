@@ -45,3 +45,11 @@ dialog::backdrop{background:#3b3e2faa}#drawer .win{box-shadow:0 20px 50px #0004}
 /* Carrinho: botão "Remover" pequeno, como link */
 .stepper button.link{width:auto;height:auto;margin-left:10px;padding:0;border:0;border-radius:0;background:none;font-size:13px;font-weight:600;color:#4a6a30;text-decoration:underline}
 .big{font:400 20px var(--head)}
+/* Carrinho: painel lateral na altura da tela, com o botão embaixo */
+#drawer .win{display:flex;flex-direction:column;height:100%}
+#drawer .body{flex:1;display:flex;flex-direction:column;min-height:0}
+#lines{flex:1;overflow:auto;display:flex;flex-direction:column}
+#lines .empty{margin:auto 0;border:0;background:none;text-align:center;padding:24px 12px;color:#6b6f5e}
+#lines .empty::before{content:"";display:block;width:90px;height:56px;margin:0 auto 14px;background:url(../assets/images/croc.png) center/contain no-repeat;opacity:.3}
+#sum{margin:12px 0 4px}#checkout{margin-top:10px}
+#drawer .body>.link{align-self:center;margin-top:10px}
