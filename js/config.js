@@ -13,7 +13,7 @@ JV.categories = [
 ];
 /* GALERIA: img = caminho da foto (ex.: "assets/images/galeria-polaroids.jpg"). Vazio = usa a foto de exemplo do produto, ou mostra um espaço reservado. */
 JV.gallery = [
-  { title: "Polaroids", cat: "polaroids", img: "" },
+  { title: "Polaroids", cat: "polaroids", img: "assets/images/polaroid1.png" },
   { title: "Photocards", cat: "photocards", img: "" },
   { title: "Impressões fotográficas", cat: "impressoes", img: "" },
   { title: "Papel e acabamento", cat: "", img: "" },
