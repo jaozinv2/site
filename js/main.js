@@ -9,6 +9,16 @@ const minPrice = p => Math.min(...p.tiers.map(t => t[1]));
 
 // Ilustração do produto em SVG (variante v muda a cor); usa as fotos de p.images quando existirem
 const art = (p, v = 0) => {
+  const images = Array.isArray(p.images) ? p.images.filter(Boolean) : [];
+  const src = images.length ? images[v % images.length] : "";
+
+  // Se houver fotografia cadastrada, mostra a imagem diretamente.
+  if (src) {
+    return `<img class="pimg" src="${esc(src)}"
+      alt="${esc(p.name)}" loading="lazy">`;
+  }
+
+  const bg = ["#c8f56a", "#ffd1e8", "#bfe3ff"][v % 3];
   const bg = ["#c8f56a", "#ffd1e8", "#bfe3ff"][v % 3];
   const src = p.images && p.images.length ? p.images[v % p.images.length] : "";
   // Coloca a foto escolhida dentro de um retângulo (x, y, largura, altura, arredondamento)
