@@ -93,7 +93,7 @@ const drawer = on => {
 const menu = on => { $(".top").classList.toggle("open", on); $("#menuBtn").setAttribute("aria-expanded", String(on)); };
 function openModal(id) {
   const p = JV.products.find(x => x.id === id); openId = id;
-  const n = (p.images && p.images.length) || 3;
+  const n = (p.images && p.images.length) || 1;
   $("#modalBody").innerHTML = `<div class="gal">${art(p)}<div>${Array.from({ length: n }, (_, v) => v).map(v => `<button type="button" data-act="gal" data-v="${v}" aria-label="Imagem ${v + 1}">${art(p, v)}</button>`).join("")}</div></div>
   <div><h2 id="mt">${p.name}</h2><p>${p.desc}</p><p><b>Papel:</b> ${p.paper}</p><p><b>Personalização:</b> ${p.custom}</p>${calcHTML(p, true)}</div>`;
   $("#modal").showModal();
