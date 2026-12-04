@@ -19,8 +19,8 @@ const art = (p, v = 0) => {
   }
 
   const bg = ["#c8f56a", "#ffd1e8", "#bfe3ff"][v % 3];
-  const bg = ["#c8f56a", "#ffd1e8", "#bfe3ff"][v % 3];
-  const src = p.images && p.images.length ? p.images[v % p.images.length] : "";
+
+  // Daqui para baixo, mantenha o restante do seu código original.
   // Coloca a foto escolhida dentro de um retângulo (x, y, largura, altura, arredondamento)
   const pic = (x, y, w, h, r) => `<clipPath id="c-${p.id}-${v}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}"/></clipPath><image href="${src}" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid slice" clip-path="url(#c-${p.id}-${v})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="none" stroke="#1d2a6b" stroke-width="2"/>`;
   const body = p.cat === "polaroids"
