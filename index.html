@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JV Impressões — Polaroids, photocards e impressões fotográficas</title>
+<meta name="description" content="Polaroids impressas, photocards personalizados e impressões fotográficas. Calcule o preço, monte o pedido e finalize pelo WhatsApp.">
+<meta name="theme-color" content="#3b3e2f">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="JV Impressões">
+<meta property="og:title" content="JV Impressões — Polaroids, photocards e impressões">
+<meta property="og:description" content="Calcule o preço, monte o pedido e finalize pelo WhatsApp.">
+<meta property="og:url" content="https://jaozinv2.github.io/site/"><meta property="og:image" content="https://jaozinv2.github.io/site/assets/images/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/images/croc.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"><link rel="stylesheet" href="css/identidade.css"></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.2l2.3 10.4a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L20 8H6.3"/><circle cx="9.5" cy="19.5" r="1"/><circle cx="16.5" cy="19.5" r="1"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c.3 2.6 2.600 5 5.600 6l1.400-1.400-2-1-.9.8c-.9-.4-1.600-1.100-2-2l.8-.9-1-2z"/></symbol>
+<symbol id="i-ig" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3.6"/><path d="M16.800 7.200h.01"/></symbol>
+</defs></svg>
+<a class="skip" href="#catalogo">Ir para os produtos</a>
+<header class="top"><a class="logo" href="#inicio" aria-label="JV Impressões — início">JV Impressões</a>
+<button type="button" id="menuBtn" class="btn alt" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
+<nav id="menu" aria-label="Principal"><a href="#catalogo">Produtos</a><a href="#sobre">Sobre</a><a href="#galeria">Galeria</a><a href="#como">Como pedir</a><a href="#faq">Dúvidas</a><a href="#contato">Contato</a></nav>
+<button type="button" id="cartBtn" class="btn" data-act="cart" aria-label="Abrir carrinho"><svg class="ic" aria-hidden="true"><use href="#i-cart"/></svg><span class="t">Carrinho</span> <span id="badge" hidden>0</span></button></header>
+<main>
+<section id="inicio" class="hero"><div class="win"><div class="body">
+<h1>Suas fotos, suas memórias, do seu jeito.</h1>
+<p>Polaroids impressas, photocards personalizados e impressões fotográficas. Veja o preço na hora e finalize pelo WhatsApp.</p>
+<a class="btn" href="#catalogo">Conhecer os produtos</a> <a class="btn alt" href="#como">Como pedir</a></div></div></section>
+<section id="populares" aria-labelledby="t-pop"><h2 class="label" id="t-pop">Mais pedidos</h2><div class="grid" id="popular"></div></section>
+<section class="promo" aria-labelledby="t-desc"><h2 class="label" id="t-desc">Desconto por quantidade</h2><p>Nas polaroids, quanto maior o pedido, menor o preço de cada uma.</p><ul id="tiersPromo"></ul></section>
+<section id="catalogo" aria-labelledby="t-cat"><h2 class="label" id="t-cat">Catálogo</h2>
+<div class="tools"><label>Buscar produto <input id="search" type="search" placeholder="Ex.: polaroid"></label>
+<label>Ordenar <select id="sort"><option value="padrao">Padrão</option><option value="menor">Menor preço</option><option value="maior">Maior preço</option></select></label>
+<div id="chips" role="group" aria-label="Filtrar por categoria"></div></div>
+<div class="grid" id="grid"></div></section>
+<section id="sobre" class="about" aria-labelledby="t-sobre"><div><h2 class="label" id="t-sobre">Sobre a JV Impressões</h2>
+<p>A JV Impressões é um pequeno negócio de impressão. Trabalhamos com polaroids impressas, photocards personalizados e impressões fotográficas.</p>
+<p>Você escolhe o produto, vê o valor na hora e finaliza o pedido pelo WhatsApp, onde combinamos os detalhes.</p>
+<ul class="pillars"><li>Impressão em papel fotográfico</li><li>Valor total à vista antes de pedir</li><li>Atendimento direto pelo WhatsApp</li></ul></div>
+<img src="assets/images/logo-completa.png" alt="Logotipo da JV Impressões: jacaré com as letras JV" width="320" height="256" loading="lazy"></section>
+<section id="galeria" aria-labelledby="t-gal"><h2 class="label" id="t-gal">Galeria</h2><div class="gallery" id="gallery"></div></section>
+<section id="como" aria-labelledby="t-como"><h2 class="label" id="t-como">Como pedir</h2><ol class="steps2">
+<li><b>01</b>Escolha seu produto.</li><li><b>02</b>Defina a quantidade.</li><li><b>03</b>Adicione ao carrinho.</li><li><b>04</b>Finalize pelo WhatsApp.</li><li><b>05</b>Combine os detalhes do pedido.</li></ol></section>
+<section id="faq" aria-labelledby="t-faq"><h2 class="label" id="t-faq">Perguntas frequentes</h2>
+<details><summary>Como faço meu pedido?</summary><p>Escolha os produtos, defina as quantidades, adicione ao carrinho e toque em “Finalizar pedido”. O WhatsApp abre com o resumo pronto para enviar.</p></details>
+<details><summary>Como envio minhas fotografias?</summary><p>Depois de enviar o pedido, o atendimento continua pelo WhatsApp. Combine por lá o envio das imagens.</p></details>
+<details><summary>Quais produtos estão disponíveis?</summary><p>Polaroids, photocards e impressões fotográficas. Todos aparecem no catálogo, com preço e calculadora.</p></details>
+<details><summary>Como funcionam os descontos por quantidade?</summary><p>Cada produto tem a sua própria tabela. Nas polaroids, o preço de cada unidade cai conforme a quantidade. Nos demais produtos, o preço é único. Não há desconto geral sobre o carrinho.</p></details>
+<details><summary>Como faço o pagamento?</summary><p><span class="pendente">Pendente de preenchimento</span> Informe aqui as formas de pagamento aceitas.</p></details>
+<details><summary>Como funciona a retirada?</summary><p><span class="pendente">Pendente de preenchimento</span> Informe aqui as opções de retirada ou entrega.</p></details>
+<details><summary>Posso pedir várias imagens diferentes?</summary><p>Sim. A quantidade é o total de unidades do produto. Combine pelo WhatsApp quais imagens vão em cada uma.</p></details></section>
+<section id="contato" class="paper" aria-labelledby="t-con"><h2 class="label" id="t-con">Contato</h2><p>Dúvidas ou pedidos? Fale com a gente.</p><div class="contact" id="contatoLinks"></div></section>
+</main>
+<footer><img class="flogo" src="assets/images/croc.png" alt="" width="92" height="56"><nav aria-label="Rodapé"><a href="#catalogo">Produtos</a><a href="#como">Como pedir</a><a href="#faq">Dúvidas</a><a href="#contato">Contato</a></nav><p>© <span id="ano"></span> JV Impressões</p></footer>
+<a id="wa" class="wa" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg></a>
+<div id="backdrop"></div>
+<aside id="drawer" aria-hidden="true" aria-label="Carrinho"><div class="win"><div class="bar"><span>Seu carrinho</span><button type="button" data-act="close" aria-label="Fechar carrinho">×</button></div>
+<div class="body"><ul id="lines"></ul><div id="sum"></div><p id="waNote" hidden>Número de WhatsApp ainda não configurado (js/config.js).</p>
+<button type="button" id="checkout" class="btn" disabled>Finalizar pedido no WhatsApp</button><button type="button" id="clearCart" class="link" hidden>Limpar carrinho</button><button type="button" class="link" data-act="close">Continuar comprando</button></div></div></aside>
+<dialog id="modal" aria-labelledby="mt"><div class="win"><div class="bar"><span>Detalhes</span><button type="button" data-close aria-label="Fechar">×</button></div><div class="body two" id="modalBody"></div></div></dialog>
+<div id="toast" role="status"></div>
+<script src="js/config.js"></script><script src="js/products.js"></script><script src="js/calculator.js"></script><script src="js/cart.js"></script><script src="js/whatsapp.js"></script><script src="js/main.js"></script>
+</body></html>
